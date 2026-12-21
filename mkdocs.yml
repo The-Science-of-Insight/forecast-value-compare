@@ -1,0 +1,12 @@
+site_name: decision-value-audit
+site_description: "In simulation, accuracy misranked forecasts by value mainly when accuracy was close"
+site_url: https://the-science-of-insight.github.io/decision-value-audit/
+repo_url: https://github.com/The-Science-of-Insight/decision-value-audit
+repo_name: The-Science-of-Insight/decision-value-audit
+theme:
+  name: material
+  features: [content.code.copy]
+markdown_extensions: [admonition, tables, pymdownx.superfences, {toc: {permalink: true}}]
+nav:
+  - Home: index.md
+  - How it was made: method.md
