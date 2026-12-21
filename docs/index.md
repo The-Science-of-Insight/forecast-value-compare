@@ -43,6 +43,10 @@ decision-value-audit --help          # or: python -m decision_value_audit --help
 | `hac_value_test(va, vb, lag=None, z=1.959964)` |
 | `audit(y, forecasts, cost, thresholds=None, benefit=1.0, method="hac", level=0.95, lag=None, block=7, n_boot=2000, seed=0)` |
 
+## Worked example
+
+[docs/examples/walkthrough.ipynb](examples/walkthrough.ipynb) applies the tool to data outside its case study, step by step, with outputs.
+
 ## When to trust it
 
 Every result from this tool is scoped to the case study's simulation. The docstring below, copied verbatim from the reviewed code, says when to trust it and when not to.
