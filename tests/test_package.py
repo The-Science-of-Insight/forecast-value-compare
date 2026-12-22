@@ -2,23 +2,23 @@
 import subprocess
 import sys
 
-import decision_value_audit
+import forecast_value_compare
 
 
 def test_imports_from_installed_package():
-    assert "site-packages" in decision_value_audit.__file__ or "dist-packages" in decision_value_audit.__file__ or "src" in decision_value_audit.__file__
+    assert "site-packages" in forecast_value_compare.__file__ or "dist-packages" in forecast_value_compare.__file__ or "src" in forecast_value_compare.__file__
 
 
 def test_docstring_says_when_to_trust_it():
-    doc = (decision_value_audit.__doc__ or "").lower()
+    doc = (forecast_value_compare.__doc__ or "").lower()
     assert len(doc) > 400 and ("trust" in doc or "when not" in doc)
 
 
 def test_version():
-    assert getattr(decision_value_audit, "__version__", "0.1.0") == "0.1.0"
+    assert getattr(forecast_value_compare, "__version__", "0.1.0") == "0.1.0"
 
 
 def test_command_line_help():
-    r = subprocess.run([sys.executable, "-m", "decision_value_audit", "--help"], capture_output=True, text=True)
+    r = subprocess.run([sys.executable, "-m", "forecast_value_compare", "--help"], capture_output=True, text=True)
     out = (r.stdout + r.stderr).lower()
     assert "usage" in out or "decision_value_audit" in out

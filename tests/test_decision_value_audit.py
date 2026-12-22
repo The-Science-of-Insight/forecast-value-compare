@@ -11,7 +11,7 @@ import tempfile
 import numpy as np
 
 inv = load_study()
-import decision_value_audit as dva
+import forecast_value_compare as dva
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SHARED = ("decision_value", "brier", "value_curve", "tune_threshold", "block_bootstrap_means",

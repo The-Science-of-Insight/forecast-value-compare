@@ -1,7 +1,7 @@
 """Benchmark case for decision_value_audit: make(n, rng) returns a zero-argument call to time."""
 import numpy as np
 
-import decision_value_audit as tool
+import forecast_value_compare as tool
 
 SIZES = {"small": 200, "large": 5000}
 

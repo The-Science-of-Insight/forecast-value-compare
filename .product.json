@@ -1,6 +1,8 @@
 {
- "repo": "decision-value-audit",
- "dist": "soi-decision-value-audit",
+ "repo": "forecast-value-compare",
+ "dist": "soi-forecast-value-compare",
+ "module": "forecast_value_compare",
+ "old_repo": "decision-value-audit",
  "tool": "decision_value_audit",
  "version": "0.1.0",
  "domain": "datascience",

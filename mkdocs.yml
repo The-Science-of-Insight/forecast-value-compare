@@ -1,8 +1,8 @@
-site_name: decision-value-audit
+site_name: forecast-value-compare
 site_description: "In simulation, accuracy misranked forecasts by value mainly when accuracy was close"
-site_url: https://the-science-of-insight.github.io/decision-value-audit/
-repo_url: https://github.com/The-Science-of-Insight/decision-value-audit
-repo_name: The-Science-of-Insight/decision-value-audit
+site_url: https://the-science-of-insight.github.io/forecast-value-compare/
+repo_url: https://github.com/The-Science-of-Insight/forecast-value-compare
+repo_name: The-Science-of-Insight/forecast-value-compare
 theme:
   name: material
   features: [content.code.copy]
